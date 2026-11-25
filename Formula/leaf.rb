@@ -10,12 +10,12 @@ class Leaf < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.1/leaf-aarch64-apple-darwin.tar.gz"
-      sha256 "15e60c93818056082c655b956699e7296667cb0c7e1d077a685d31118df2828f"
+      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.2/leaf-aarch64-apple-darwin.tar.gz"
+      sha256 "fe806d6272c1e0c2f6099de47e217fb1eaf4db4415ce9fd93f2a24bb550bcca4"
     end
     on_intel do
-      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.1/leaf-x86_64-apple-darwin.tar.gz"
-      sha256 "5a83318bfce6d6c7e07ef3a8fcb0665626306fcecbd3a56d87d254d5f90b532b"
+      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.2/leaf-x86_64-apple-darwin.tar.gz"
+      sha256 "9e1284c5a254b4764025e8f07da0a1d9dca1559907d0351710091834b0ec7337"
     end
   end
 
@@ -23,12 +23,12 @@ class Leaf < Formula
     depends_on "alsa-lib"
 
     on_arm do
-      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.1/leaf-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e0b506679a32a07a844f160cd6d61c9972c8f90b5cf6ab650fa17fbda33be8e3"
+      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.2/leaf-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aa670623b0cf11251483490d6304c4a0868638b6d09054ed4e20ec9b0955f879"
     end
     on_intel do
-      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.1/leaf-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "66528523582f42e5e083d8edf91e839f28d949ab37972961719a645455625807"
+      url "https://github.com/DeepanshuMishraa/leaf/releases/download/v0.18.2/leaf-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3f84e48f8391ab8165ed581c7db3127852fa2ae4eb55ebc477869cce760b3533"
     end
   end
 
