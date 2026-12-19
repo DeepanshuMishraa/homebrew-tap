@@ -14,13 +14,18 @@ cask "sheet" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "Sheet.app"
 
+  postflight_steps do
+    run "/usr/bin/codesign", args: ["--verify", "--deep", "--strict", "{{appdir}}/Sheet.app"]
+    run "/usr/bin/xattr", args: ["-drs", "com.apple.quarantine", "{{appdir}}/Sheet.app"],
+                          writable_paths: ["Sheet.app"], writable_base: :appdir
+  end
+
   caveats <<~EOS
-    Sheet is not notarized by Apple. If macOS cannot verify Sheet and you
-    trust the download, open System Settings > Privacy & Security after
-    trying to launch Sheet and choose Open Anyway.
+    Sheet is not notarized by Apple. This cask verifies the DMG checksum and
+    app signature, then removes the quarantine flag from Sheet.app only.
   EOS
 end
