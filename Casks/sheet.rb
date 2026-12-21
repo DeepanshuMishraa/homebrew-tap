@@ -1,6 +1,6 @@
 cask "sheet" do
-  version "1.2.0"
-  sha256 "3f0b5a64c906b74901f989aedc5c385cf48c58a84ffa5c7373a1c0d532d719db"
+  version "1.0.0"
+  sha256 "7a815dcf60c54b15fa344c148c91a54e5d7a175f47c37814fa7b33e7d86ce275"
 
   url "https://github.com/DeepanshuMishraa/sheet/releases/download/v#{version}/Sheet-macos-arm64.dmg"
   name "Sheet"
@@ -14,7 +14,7 @@ cask "sheet" do
 
   auto_updates true
   depends_on arch: :arm64
-  depends_on macos: :monterey
+  depends_on macos: :ventura
 
   app "Sheet.app"
 
