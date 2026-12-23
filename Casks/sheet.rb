@@ -1,6 +1,6 @@
 cask "sheet" do
-  version "1.0.3"
-  sha256 "0ebe2970177c401ae4272f4bcb264a8c54881596e33e4aa683b47223b06d5bce"
+  version "1.0.4"
+  sha256 "c1bc417b9c01ea528b06c139af9f6587145715a38f07c63cae24962251e23de4"
 
   url "https://github.com/DeepanshuMishraa/sheet/releases/download/v#{version}/Sheet-macos-arm64.dmg"
   name "Sheet"
