@@ -1,6 +1,6 @@
 cask "sheet" do
-  version "1.7.2"
-  sha256 "0b6d8ffcffb2d4f2d590943de1aaeb302c6ada91707453f741c147091e0b3c86"
+  version "1.8.0"
+  sha256 "e703d413bd0fb2fc850efab7d9cacfa01e5b09dd86d3ca6c349b1fdd827a0701"
 
   url "https://github.com/DeepanshuMishraa/sheet/releases/download/v#{version}/Sheet-macos-arm64.dmg"
   name "Sheet"
@@ -20,12 +20,5 @@ cask "sheet" do
 
   postflight_steps do
     run "/usr/bin/codesign", args: ["--verify", "--deep", "--strict", "{{appdir}}/Sheet.app"]
-    run "/usr/bin/xattr", args: ["-drs", "com.apple.quarantine", "{{appdir}}/Sheet.app"],
-                          writable_paths: ["Sheet.app"], writable_base: :appdir
   end
-
-  caveats <<~EOS
-    Sheet is not notarized by Apple. This cask verifies the DMG checksum and
-    app signature, then removes the quarantine flag from Sheet.app only.
-  EOS
 end
